@@ -52,6 +52,11 @@ struct SceneData {
 	float z_far;
 	float z_near;
 
+	float cluster_z_near;
+	float inv_cluster_z_range;
+	uint pad0;
+	uint pad1;
+
 	float roughness_limiter_amount;
 	float roughness_limiter_limit;
 	float opaque_prepass_threshold;
